@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Gonzo is no longer maintained. TYPO3 has been able to update the URLs of subpages and create redirects [since version 10.1](https://docs.typo3.org/c/typo3/cms-core/main/en-us/Changelog/10.1/Feature-89115-Auto-createRedirectsOnSlugChanges.html) with EXT:redirects installed. To exclude a page when generating the URLs of its subpages, use [Masi](https://github.com/b13/masi).
+
 # Gonzo for TYPO3
 
 Take control of your Page URLs in TYPO3 v9.
