@@ -25,7 +25,7 @@ Afterwards activate the extension via Extension Manager. You should see a new mo
 
 ## Credits
 
-Made with ❤ by [b13 GmbH](https://b13.com), Germany. 2019.
+Made with ❤ by [b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=gonzo), Germany. 2019.
 
 ## License
 
